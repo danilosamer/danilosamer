@@ -1,4 +1,5 @@
-Estudante de Programação
+Data Science student at FGV (1/8)
+Learning competitive programming
 
 <!--
 **danilosamer/danilosamer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
