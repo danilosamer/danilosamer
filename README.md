@@ -1,4 +1,4 @@
-Data Science student at FGV (1/8)\n
+Data Science student at FGV (1/8), 
 Learning competitive programming
 
 <!--
